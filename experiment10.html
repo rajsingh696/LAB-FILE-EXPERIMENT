@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Navbar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", serif;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a,
+        .buttons a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 25px;
+        }
+
+        .welcome {
+            height: 520px;
+        }
+
+        .outcome {
+            border-top: 2px solid black;
+            padding: 40px 0;
+        }
+
+        .outcome h2 {
+            margin-bottom: 40px;
+        }
+
+        .outcome p {
+            font-size: 28px;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ShopEase</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="buttons">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <section class="welcome">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </section>
+
+    <section class="outcome">
+        <h2>Outcome</h2>
+        <p>Created a responsive E-commerce style navbar with logo, menu items, and cart/login buttons.</p>
+    </section>
+
+</body>
+</html>
